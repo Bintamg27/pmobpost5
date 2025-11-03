@@ -11,6 +11,8 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Pmobdisplay">
+
+        <!-- Activity utama yang akan dijalankan saat aplikasi dibuka -->
         <activity
             android:name=".MainActivity"
             android:exported="true">
@@ -20,6 +22,12 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Tambahkan deklarasi untuk AddPostActivity di sini -->
+        <activity
+            android:name=".AddPostActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>

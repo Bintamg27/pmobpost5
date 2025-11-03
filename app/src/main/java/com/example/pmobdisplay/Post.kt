@@ -1,7 +1,9 @@
 package com.example.pmobdisplay
 
+
 data class Post(
     val username: String,
+    val caption: String,
     val imageUri: String,
-    var caption: String
+    val userProfileImageResourceId: Int
 )
